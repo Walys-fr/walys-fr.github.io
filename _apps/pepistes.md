@@ -3,16 +3,19 @@ nom: Pépistes
 ordre: 2
 published: true
 statut: bientot
+avec_compte: false
 icone: /assets/images/apps/Pepistes-icone.png
 icone_nuit: /assets/images/apps/Pepistes-icone-nuit.png
 teinte: orange
 accroche: Votre prochain album, en un petit quiz.
-slogan: "Quelques questions sur votre envie du moment, et Pépistes vous propose
-  8 albums à écouter en entier, choisis pour vous. Sans compte, sans pub, sans
-  suivi."
-resume: "Un disquaire de poche : un quiz sur votre humeur, vos goûts et vos
-  notes, et l'IA d'Apple vous propose des albums vérifiés dans le catalogue
-  Apple Music, avec un extrait de 30 secondes pour chacun."
+slogan: >-
+  Quelques questions sur votre envie du moment, et Pépistes vous propose 8
+  albums à écouter en entier, choisis pour vous. Sans compte, sans pub, sans
+  suivi.
+resume: >-
+  Un disquaire de poche : un quiz sur votre humeur, vos goûts et vos notes, et
+  l'IA d'Apple vous propose des albums vérifiés dans le catalogue Apple Music,
+  avec un extrait de 30 secondes pour chacun.
 plateformes: iPhone · Mac
 prix: Gratuit · dons facultatifs
 points:
@@ -22,39 +25,54 @@ points:
   - Extraits de 30 secondes
   - Des propositions qui apprennent de vos notes
   - Synchronisation iPhone ↔ Mac par iCloud Drive
-description: "Pépistes : un petit quiz sur votre envie du moment, et l'app vous
-  propose votre prochain album. IA d'Apple sur l'appareil, sans compte, sans
-  pub, sans suivi."
+description: >-
+  Pépistes : un petit quiz sur votre envie du moment, et l'app vous propose
+  votre prochain album. IA d'Apple sur l'appareil, sans compte, sans pub, sans
+  suivi.
 presentation:
   titre: Un disquaire qui vous connaît.
-  texte: "Fini de tourner en rond dans les mêmes playlists. Répondez à quelques
+  texte: >-
+    Fini de tourner en rond dans les mêmes playlists. Répondez à quelques
     questions sur votre humeur et votre moment d'écoute : Pépistes vous propose
     des albums à découvrir en entier, qui vous ressemblent. Plus vous notez,
-    plus les propositions sont justes."
+    plus les propositions sont justes.
 fonctions:
   - icone: aide
     titre: Un quiz, 8 albums
-    texte: "Humeur, énergie, voix, époque, envie de découverte : une touche par question, et 8 albums vous sont proposés."
+    texte: >-
+      Humeur, énergie, voix, époque, envie de découverte : une touche par
+      question, et 8 albums vous sont proposés.
   - icone: musique
     titre: Extraits de 30 secondes
-    texte: Écoutez un extrait de chaque album dans l'app, puis ouvrez-le dans
-      Apple Music en un geste.
+    texte: >-
+      Écoutez un extrait de chaque album dans l'app, puis ouvrez-le dans Apple
+      Music en un geste.
   - icone: coeur
     titre: Vos notes comptent
-    texte: "Bof, Bien ou Adoré : chaque note affine les propositions suivantes et votre portrait musical."
+    texte: >-
+      Bof, Bien ou Adoré : chaque note affine les propositions suivantes et
+      votre portrait musical.
   - icone: etoile
     titre: Valeurs sûres ou pépites
-    texte: Albums reconnus, vraies découvertes ou un mélange des deux, c'est vous
-      qui choisissez.
+    texte: >-
+      Albums reconnus, vraies découvertes ou un mélange des deux, c'est vous qui
+      choisissez.
   - icone: nuage
     titre: iPhone et Mac
-    texte: Retrouvez votre liste et vos réglages sur vos appareils, grâce à un
+    texte: >-
+      Retrouvez votre liste et vos réglages sur vos appareils, grâce à un
       dossier iCloud Drive que vous choisissez.
   - icone: cadenas
     titre: IA sur l'appareil
-    texte: Les propositions sont écrites par Apple Intelligence directement sur
-      votre appareil. Vos goûts restent chez vous.
-captures: []
+    texte: >-
+      Les propositions sont écrites par Apple Intelligence directement sur votre
+      appareil. Vos goûts restent chez vous.
+captures:
+  - /assets/images/apps/Pepistes-iPhone-1.png
+  - /assets/images/apps/Pepistes-iPhone-5.png
+  - /assets/images/apps/Pepistes-iPhone-4.png
+  - /assets/images/apps/Pepistes-iPhone-3.png
+  - /assets/images/apps/Pepistes-iPhone-2.png
 format_captures: iphone
 infos:
   - libelle: Plateformes
@@ -67,10 +85,11 @@ infos:
     valeur: Aucun compte à créer
 vie_privee:
   titre: Vos goûts ne regardent que vous.
-  texte: "Pépistes fonctionne sans compte, sans publicité et sans outil de
+  texte: >-
+    Pépistes fonctionne sans compte, sans publicité et sans outil de
     statistiques. L'IA d'Apple travaille directement sur votre appareil : vos
     réponses, vos notes et votre portrait ne quittent pas votre iPhone ou votre
-    Mac."
+    Mac.
 support:
   appareil: ex. iPhone 16 Pro
   systeme: Réglages › Général › Informations
@@ -85,7 +104,8 @@ faq:
       don (Réglages › Général › Soutenir Pépistes). Il est facultatif et ne
       débloque rien.
   - question: Comment obtenir le remboursement d'un don ?
-    reponse: Les dons passant par Apple, les demandes de remboursement se font
+    reponse: >-
+      Les dons passant par Apple, les demandes de remboursement se font
       directement auprès d'Apple sur reportaproblem.apple.com.
   - question: Pourquoi Apple Intelligence est-elle nécessaire ?
     reponse: >-
@@ -97,21 +117,27 @@ faq:
       Pour l'activer : Réglages › Apple Intelligence et Siri sur l'iPhone, ou
       Réglages Système › Apple Intelligence et Siri sur le Mac.
   - question: La première recherche est longue, est-ce normal ?
-    reponse: "Oui. Au premier lancement, l'IA d'Apple doit se charger : la première recherche peut prendre jusqu'à une minute. Les suivantes sont bien plus rapides. Vous pouvez annuler à tout moment."
+    reponse: >-
+      Oui. Au premier lancement, l'IA d'Apple doit se charger : la première
+      recherche peut prendre jusqu'à une minute. Les suivantes sont bien plus
+      rapides. Vous pouvez annuler à tout moment.
   - question: Comment sont choisis les albums ?
     reponse: >-
       L'IA tient compte de vos réponses au quiz, de vos artistes et styles
       favoris, de votre portrait musical et des albums que vous avez notés.
 
 
-      Chaque proposition est ensuite vérifiée dans le catalogue Apple Music :
-      un album introuvable est écarté et remplacé.
+      Chaque proposition est ensuite vérifiée dans le catalogue Apple Music : un
+      album introuvable est écarté et remplacé.
   - question: Comment avoir des propositions plus justes ?
-    reponse: Notez les albums que vous écoutez (Bof, Bien ou Adoré). Votre portrait
+    reponse: >-
+      Notez les albums que vous écoutez (Bof, Bien ou Adoré). Votre portrait
       musical se met à jour tout seul toutes les 5 notes, et vous pouvez le
       corriger à tout moment dans Réglages › Profil.
   - question: Comment écouter l'album en entier ?
-    reponse: "Touchez le bouton Apple Music de l'album : il s'ouvre dans l'app Musique. L'écoute complète dépend de votre abonnement Apple Music."
+    reponse: >-
+      Touchez le bouton Apple Music de l'album : il s'ouvre dans l'app Musique.
+      L'écoute complète dépend de votre abonnement Apple Music.
   - question: Comment synchroniser mon iPhone et mon Mac ?
     reponse: >-
       1. Sur chaque appareil, allez dans Réglages › Général.
@@ -123,24 +149,31 @@ faq:
       Votre liste, vos notes, votre portrait et vos réglages se synchronisent
       ensuite automatiquement.
   - question: "Je change d'appareil : comment garder mes données ?"
-    reponse: Si la synchronisation iCloud Drive est activée, installez Pépistes sur
-      le nouvel appareil et, à l'accueil, choisissez « J'utilise déjà Pépistes
-      sur un autre appareil », puis le même dossier. Tout est récupéré.
+    reponse: >-
+      Si la synchronisation iCloud Drive est activée, installez Pépistes sur le
+      nouvel appareil et, à l'accueil, choisissez « J'utilise déjà Pépistes sur
+      un autre appareil », puis le même dossier. Tout est récupéré.
   - question: Comment modifier mes artistes et mes styles ?
-    reponse: Dans les Réglages de l'app, rubriques Artistes et Styles. Vous pouvez
+    reponse: >-
+      Dans les Réglages de l'app, rubriques Artistes et Styles. Vous pouvez
       aussi revoir l'accueil complet dans Réglages › Général › Revoir l'accueil.
   - question: L'app a-t-elle besoin d'internet ?
-    reponse: Oui, pour vérifier les albums dans le catalogue Apple Music, afficher
-      les pochettes et écouter les extraits. L'IA, elle, fonctionne sur votre
+    reponse: >-
+      Oui, pour vérifier les albums dans le catalogue Apple Music, afficher les
+      pochettes et écouter les extraits. L'IA, elle, fonctionne sur votre
       appareil.
   - question: "J'ai supprimé l'app : mes données sont-elles perdues ?"
-    reponse: "Les données sont stockées dans l'app : la supprimer les efface. Si la synchronisation était activée, le fichier enregistré dans votre dossier iCloud Drive permet de tout retrouver."
+    reponse: >-
+      Les données sont stockées dans l'app : la supprimer les efface. Si la
+      synchronisation était activée, le fichier enregistré dans votre dossier
+      iCloud Drive permet de tout retrouver.
 confidentialite:
   mise_a_jour: 17 décembre 2026
   politique:
     - titre: En une phrase
-      texte: Pépistes ne collecte et ne partage aucune donnée personnelle. Vos
-        goûts, vos réponses et vos notes restent sur votre appareil.
+      texte: >-
+        Pépistes ne collecte et ne partage aucune donnée personnelle. Vos goûts,
+        vos réponses et vos notes restent sur votre appareil.
     - titre: Quelles données sont concernées
       texte: >-
         L'application vous permet d'enregistrer :
@@ -162,8 +195,8 @@ confidentialite:
         entrepreneur individuel basé à La Réunion (France).
     - titre: Où sont stockées ces données
       texte: >-
-        Toutes les données sont stockées **localement sur votre appareil**,
-        dans l'espace de stockage propre à l'application. Pépistes :
+        Toutes les données sont stockées **localement sur votre appareil**, dans
+        l'espace de stockage propre à l'application. Pépistes :
 
 
         - ne dispose d'aucun serveur
@@ -210,8 +243,8 @@ confidentialite:
 
         Je ne reçois ni votre nom, ni votre e-mail, ni vos coordonnées
         bancaires. L'app utilise le framework StoreKit d'Apple pour afficher et
-        régler les dons ; aucune information n'est envoyée à Walys ni à un
-        autre serveur.
+        régler les dons ; aucune information n'est envoyée à Walys ni à un autre
+        serveur.
     - titre: Suivi, publicité, traceurs
       texte: |-
         Pépistes :
@@ -221,16 +254,18 @@ confidentialite:
         - n'intègre aucun SDK tiers de suivi publicitaire
         - ne vend, ne loue et ne partage aucune information avec qui que ce soit
     - titre: Autorisations demandées par l'application
-      texte: "Pépistes ne demande accès à aucune fonctionnalité sensible de votre
+      texte: >-
+        Pépistes ne demande accès à aucune fonctionnalité sensible de votre
         appareil : ni appareil photo, ni microphone, ni contacts, ni
         localisation, ni photos. Elle n'accède qu'au dossier iCloud Drive que
-        vous choisissez vous-même pour la synchronisation."
+        vous choisissez vous-même pour la synchronisation.
     - titre: Bibliothèques et services tiers
-      texte: "Pépistes n'intègre aucune bibliothèque logicielle tierce ni aucun kit
-        de développement (SDK) externe. Seuls les frameworks natifs d'Apple sont
+      texte: >-
+        Pépistes n'intègre aucune bibliothèque logicielle tierce ni aucun kit de
+        développement (SDK) externe. Seuls les frameworks natifs d'Apple sont
         utilisés : SwiftUI, SwiftData, Foundation Models (Apple Intelligence,
-        sur l'appareil), AVFoundation (lecture des extraits) et StoreKit
-        (dons, via l'App Store)."
+        sur l'appareil), AVFoundation (lecture des extraits) et StoreKit (dons,
+        via l'App Store).
     - titre: Suppression de vos données
       texte: >-
         Vous pouvez à tout moment :
@@ -253,21 +288,26 @@ confidentialite:
         pouvez introduire une réclamation auprès de la CNIL (Commission
         Nationale de l'Informatique et des Libertés) : www.cnil.fr.
     - titre: Modifications de cette politique
-      texte: Si cette politique venait à évoluer (par exemple lors de l'ajout d'une
+      texte: >-
+        Si cette politique venait à évoluer (par exemple lors de l'ajout d'une
         nouvelle fonctionnalité), la date de mise à jour en haut de cette page
         serait modifiée en conséquence.
     - titre: Utilisation par des mineurs
-      texte: Pépistes ne collectant aucune donnée, elle peut être utilisée sans
+      texte: >-
+        Pépistes ne collectant aucune donnée, elle peut être utilisée sans
         restriction d'âge particulière.
     - titre: Contact
-      texte: "Pour toute question concernant cette politique de confidentialité, vous
-        pouvez me contacter à l'adresse suivante : [email]"
-  stockage: Votre liste, vos notes, votre portrait et vos réglages sont
-    enregistrés **uniquement sur votre appareil**, et dans votre dossier iCloud
-    Drive si vous activez la synchronisation.
+      texte: >-
+        Pour toute question concernant cette politique de confidentialité, vous
+        pouvez me contacter à l'adresse suivante : [email]
+  stockage: >-
+    Votre liste, vos notes, votre portrait et vos réglages sont enregistrés
+    **uniquement sur votre appareil**, et dans votre dossier iCloud Drive si
+    vous activez la synchronisation.
   autorisations:
     - element: Internet
-      usage: Vérifier les albums dans le catalogue Apple Music, afficher les
+      usage: >-
+        Vérifier les albums dans le catalogue Apple Music, afficher les
         pochettes et lire les extraits
     - element: Dossier iCloud Drive
       usage: Uniquement celui que vous choisissez, pour la synchronisation
