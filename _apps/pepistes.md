@@ -2,8 +2,9 @@
 nom: Pépistes
 ordre: 2
 published: true
-statut: bientot
+statut: dispo
 avec_compte: false
+lien_app_store: https://apps.apple.com/fr/app/pepistes/id6848637610
 icone: /assets/images/apps/Pepistes-icone.png
 icone_nuit: /assets/images/apps/Pepistes-icone-nuit.png
 teinte: orange
