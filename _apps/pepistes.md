@@ -3,8 +3,8 @@ nom: Pépistes
 ordre: 2
 published: true
 statut: dispo
-avec_compte: false
 lien_app_store: https://apps.apple.com/fr/app/pepistes/id6848637610
+avec_compte: false
 icone: /assets/images/apps/Pepistes-icone.png
 icone_nuit: /assets/images/apps/Pepistes-icone-nuit.png
 teinte: orange
@@ -22,14 +22,13 @@ prix: Gratuit · dons facultatifs
 points:
   - Gratuit, sans pub ni suivi
   - Un quiz sur votre envie du moment
-  - 8 albums vérifiés dans Apple Music
+  - Jusqu'à 5 albums pour votre envie + 1 hors champ
   - Extraits de 30 secondes
   - Des propositions qui apprennent de vos notes
   - Synchronisation iPhone ↔ Mac par iCloud Drive
 description: >-
   Pépistes : un petit quiz sur votre envie du moment, et l'app vous propose
-  votre prochain album. IA d'Apple sur l'appareil, sans compte, sans pub, sans
-  suivi.
+  votre prochain album. IA d'Apple, sans compte, sans pub, sans suivi.
 presentation:
   titre: Un disquaire qui vous connaît.
   texte: >-
@@ -39,10 +38,11 @@ presentation:
     plus les propositions sont justes.
 fonctions:
   - icone: aide
-    titre: Un quiz, 8 albums
+    titre: Un quiz, 6 albums
     texte: >-
-      Humeur, énergie, voix, époque, envie de découverte : une touche par
-      question, et 8 albums vous sont proposés.
+      Une touche par question (humeur, énergie, instruments, voix, époque…) :
+      jusqu'à 5 albums pour votre envie du moment, plus 1 album « hors champ » choisi
+      d'après vos goûts.
   - icone: musique
     titre: Extraits de 30 secondes
     texte: >-
@@ -64,10 +64,10 @@ fonctions:
       Retrouvez votre liste et vos réglages sur vos appareils, grâce à un
       dossier iCloud Drive que vous choisissez.
   - icone: cadenas
-    titre: IA sur l'appareil
+    titre: L'IA d'Apple, en toute confidentialité
     texte: >-
-      Les propositions sont écrites par Apple Intelligence directement sur votre
-      appareil. Vos goûts restent chez vous.
+      Les propositions sont écrites par Apple Intelligence, sur votre appareil ou
+      sur les serveurs sécurisés d'Apple. Vos goûts ne sont jamais conservés.
 captures:
   - /assets/images/apps/Pepistes-iPhone-1.png
   - /assets/images/apps/Pepistes-iPhone-5.png
@@ -88,9 +88,9 @@ vie_privee:
   titre: Vos goûts ne regardent que vous.
   texte: >-
     Pépistes fonctionne sans compte, sans publicité et sans outil de
-    statistiques. L'IA d'Apple travaille directement sur votre appareil : vos
-    réponses, vos notes et votre portrait ne quittent pas votre iPhone ou votre
-    Mac.
+    statistiques. Les propositions sont écrites par Apple Intelligence, sur
+    votre appareil ou sur les serveurs sécurisés d'Apple (Private Cloud
+    Compute), qui ne conservent rien. Je n'ai accès à aucune de vos données.
 support:
   appareil: ex. iPhone 16 Pro
   systeme: Réglages › Général › Informations
@@ -110,8 +110,8 @@ faq:
       directement auprès d'Apple sur reportaproblem.apple.com.
   - question: Pourquoi Apple Intelligence est-elle nécessaire ?
     reponse: >-
-      Les propositions sont écrites par l'IA d'Apple, directement sur votre
-      appareil. Il faut donc un appareil compatible (iPhone 15 Pro ou plus
+      Les propositions sont écrites par l'IA d'Apple, sur votre appareil ou sur
+      ses serveurs sécurisés. Il faut donc un appareil compatible (iPhone 15 Pro ou plus
       récent, Mac avec puce Apple) et Apple Intelligence activée.
 
 
@@ -130,6 +130,12 @@ faq:
 
       Chaque proposition est ensuite vérifiée dans le catalogue Apple Music : un
       album introuvable est écarté et remplacé.
+  - question: Qu'est-ce que l'album « hors champ » ?
+    reponse: >-
+      En plus des albums choisis pour votre envie du moment, Pépistes vous
+      propose à chaque recherche un album « hors champ » : sans lien avec le
+      quiz, il est choisi d'après vos goûts (styles, artistes, albums adorés),
+      pour vous faire une belle surprise.
   - question: Comment avoir des propositions plus justes ?
     reponse: >-
       Notez les albums que vous écoutez (Bof, Bien ou Adoré). Votre portrait
@@ -161,20 +167,21 @@ faq:
   - question: L'app a-t-elle besoin d'internet ?
     reponse: >-
       Oui, pour vérifier les albums dans le catalogue Apple Music, afficher les
-      pochettes et écouter les extraits. L'IA, elle, fonctionne sur votre
-      appareil.
+      pochettes et écouter les extraits. Sans connexion, l'IA de votre appareil
+      peut écrire les propositions, mais elles ne peuvent pas être vérifiées.
   - question: "J'ai supprimé l'app : mes données sont-elles perdues ?"
     reponse: >-
       Les données sont stockées dans l'app : la supprimer les efface. Si la
       synchronisation était activée, le fichier enregistré dans votre dossier
       iCloud Drive permet de tout retrouver.
 confidentialite:
-  mise_a_jour: 17 décembre 2026
+  mise_a_jour: 19 décembre 2026
   politique:
     - titre: En une phrase
       texte: >-
         Pépistes ne collecte et ne partage aucune donnée personnelle. Vos goûts,
-        vos réponses et vos notes restent sur votre appareil.
+        vos réponses et vos notes sont enregistrés sur votre appareil, et je n'y
+        ai jamais accès.
     - titre: Quelles données sont concernées
       texte: >-
         L'application vous permet d'enregistrer :
@@ -207,9 +214,13 @@ confidentialite:
         - ne transmet aucune donnée à Walys
 
 
-        Les propositions sont générées par **Apple Intelligence**, directement
-        sur votre appareil : vos réponses, votre portrait et vos notes ne sont
-        pas envoyés sur internet pour cela.
+        Les propositions sont générées par **Apple Intelligence** : directement
+        sur votre appareil, ou, quand c'est possible, par le modèle d'Apple qui
+        fonctionne sur ses serveurs sécurisés (**Private Cloud Compute**). Dans ce
+        cas, vos réponses, votre portrait et vos notes sont envoyés à Apple
+        uniquement le temps de rédiger les propositions : Apple ne les conserve
+        pas et ne peut pas y accéder, et Walys ne les reçoit jamais. Ce service
+        relève de la politique de confidentialité d'Apple.
 
 
         Vos données sont conservées aussi longtemps que vous gardez
@@ -265,7 +276,7 @@ confidentialite:
         Pépistes n'intègre aucune bibliothèque logicielle tierce ni aucun kit de
         développement (SDK) externe. Seuls les frameworks natifs d'Apple sont
         utilisés : SwiftUI, SwiftData, Foundation Models (Apple Intelligence,
-        sur l'appareil), AVFoundation (lecture des extraits) et StoreKit (dons,
+        sur l'appareil ou via Private Cloud Compute), AVFoundation (lecture des extraits) et StoreKit (dons,
         via l'App Store).
     - titre: Suppression de vos données
       texte: >-
