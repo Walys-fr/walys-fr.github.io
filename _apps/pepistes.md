@@ -3,8 +3,8 @@ nom: Pépistes
 ordre: 2
 published: true
 statut: dispo
-avec_compte: false
 lien_app_store: https://apps.apple.com/fr/app/pepistes/id6848637610
+avec_compte: false
 icone: /assets/images/apps/Pepistes-icone.png
 icone_nuit: /assets/images/apps/Pepistes-icone-nuit.png
 teinte: orange
@@ -41,8 +41,8 @@ fonctions:
     titre: Un quiz, 6 albums
     texte: >-
       Une touche par question (humeur, énergie, instruments, voix, époque…) :
-      jusqu'à 5 albums pour votre envie du moment, plus 1 album « hors champ »
-      choisi d'après vos goûts.
+      jusqu'à 5 albums pour votre envie du moment, plus 1 album « hors champ » choisi
+      d'après vos goûts.
   - icone: musique
     titre: Extraits de 30 secondes
     texte: >-
@@ -66,14 +66,14 @@ fonctions:
   - icone: cadenas
     titre: L'IA d'Apple, en toute confidentialité
     texte: >-
-      Les propositions sont écrites par Apple Intelligence, sur votre appareil
-      ou sur les serveurs sécurisés d'Apple. Vos goûts ne sont jamais conservés.
+      Les propositions sont écrites par Apple Intelligence, sur votre appareil ou
+      sur les serveurs sécurisés d'Apple. Vos goûts ne sont jamais conservés.
 captures:
-  - /assets/images/apps/Pepistes-AppStore-1.png
-  - /assets/images/apps/Pepistes-AppStore-2.png
-  - /assets/images/apps/Pepistes-AppStore-3.png
-  - /assets/images/apps/Pepistes-AppStore-4.png
-  - /assets/images/apps/Pepistes-AppStore-5.png
+  - /assets/images/apps/Pepistes-iPhone-1.png
+  - /assets/images/apps/Pepistes-iPhone-5.png
+  - /assets/images/apps/Pepistes-iPhone-4.png
+  - /assets/images/apps/Pepistes-iPhone-3.png
+  - /assets/images/apps/Pepistes-iPhone-2.png
 format_captures: iphone
 infos:
   - libelle: Plateformes
@@ -111,8 +111,8 @@ faq:
   - question: Pourquoi Apple Intelligence est-elle nécessaire ?
     reponse: >-
       Les propositions sont écrites par l'IA d'Apple, sur votre appareil ou sur
-      ses serveurs sécurisés. Il faut donc un appareil compatible (iPhone 15 Pro
-      ou plus récent, Mac avec puce Apple) et Apple Intelligence activée.
+      ses serveurs sécurisés. Il faut donc un appareil compatible (iPhone 15 Pro ou plus
+      récent, Mac avec puce Apple) et Apple Intelligence activée.
 
 
       Pour l'activer : Réglages › Apple Intelligence et Siri sur l'iPhone, ou
@@ -143,8 +143,14 @@ faq:
       corriger à tout moment dans Réglages › Profil.
   - question: Comment écouter l'album en entier ?
     reponse: >-
-      Touchez le bouton Apple Music de l'album : il s'ouvre dans l'app Musique.
-      L'écoute complète dépend de votre abonnement Apple Music.
+      Touchez le bouton d'écoute de l'album. Avec Apple Music, l'album s'ouvre
+      directement ; avec Spotify, Deezer, YouTube Music, Amazon Music, Tidal ou
+      Qobuz, l'app s'ouvre sur sa recherche. Choisissez votre app dans Réglages
+      › Général › Écoute. L'écoute complète dépend de votre abonnement.
+  - question: J'utilise Spotify (ou Deezer), je peux utiliser Pépistes ?
+    reponse: Oui. Toutes les fonctions marchent, y compris les extraits de 30
+      secondes. Choisissez simplement votre app dans Réglages › Général ›
+      Écoute.
   - question: Comment synchroniser mon iPhone et mon Mac ?
     reponse: >-
       1. Sur chaque appareil, allez dans Réglages › Général.
@@ -216,8 +222,8 @@ confidentialite:
 
         Les propositions sont générées par **Apple Intelligence** : directement
         sur votre appareil, ou, quand c'est possible, par le modèle d'Apple qui
-        fonctionne sur ses serveurs sécurisés (**Private Cloud Compute**). Dans
-        ce cas, vos réponses, votre portrait et vos notes sont envoyés à Apple
+        fonctionne sur ses serveurs sécurisés (**Private Cloud Compute**). Dans ce
+        cas, vos réponses, votre portrait et vos notes sont envoyés à Apple
         uniquement le temps de rédiger les propositions : Apple ne les conserve
         pas et ne peut pas y accéder, et Walys ne les reçoit jamais. Ce service
         relève de la politique de confidentialité d'Apple.
@@ -276,8 +282,8 @@ confidentialite:
         Pépistes n'intègre aucune bibliothèque logicielle tierce ni aucun kit de
         développement (SDK) externe. Seuls les frameworks natifs d'Apple sont
         utilisés : SwiftUI, SwiftData, Foundation Models (Apple Intelligence,
-        sur l'appareil ou via Private Cloud Compute), AVFoundation (lecture des
-        extraits) et StoreKit (dons, via l'App Store).
+        sur l'appareil ou via Private Cloud Compute), AVFoundation (lecture des extraits) et StoreKit (dons,
+        via l'App Store).
     - titre: Suppression de vos données
       texte: >-
         Vous pouvez à tout moment :
