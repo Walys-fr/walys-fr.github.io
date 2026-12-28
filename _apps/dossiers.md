@@ -22,6 +22,7 @@ points:
   - Chiffrement AES-256 sur l'appareil
   - Synchronisation iCloud chiffrée (au choix)
   - Sauvegardes chiffrées par mot de passe
+  - Copie rangée dans un dossier (au choix)
 description: "Dossiers : rangez, nommez et retrouvez automatiquement vos papiers
   sur iPhone, iPad et Mac. Chiffré sur l'appareil, sans compte, sans pub, sans
   suivi."
@@ -58,6 +59,11 @@ fonctions:
     titre: Sauvegarde et restauration
     texte: Une sauvegarde complète, documents et réglages compris, dans un seul
       fichier protégé par votre mot de passe. Manuelle ou automatique.
+  - icone: dossier
+    titre: Copie rangée, si vous la voulez
+    texte: "Gardez aussi une copie de vos documents, classée en dossiers, à
+      l'endroit de votre choix : ordinateur, disque externe... Ces copies ne
+      sont pas chiffrées, pour s'ouvrir sans l'app."
   - icone: telephone
     titre: Scanner intégré
     texte: Numérisez vos papiers avec l'appareil photo, ou ajoutez-les depuis
@@ -93,16 +99,24 @@ vie_privee:
     analyse sur votre appareil, les chiffre et les garde chez vous. Pas de
     compte, pas de serveur Walys, pas de publicité, aucun traceur. Si vous
     activez iCloud, vos fichiers sont chiffrés avant l'envoi et ne vont que dans
-    votre propre espace iCloud."
+    votre propre espace iCloud. Une copie non chiffrée n'existe que si vous
+    activez la copie rangée ou exportez vous-même un document."
 support:
   appareil: ex. iPhone 16, iPad Air ou MacBook Air
   systeme: Réglages › Général › Informations, ou menu Pomme › À propos de ce Mac
 faq:
   - question: Mes documents sont-ils envoyés sur un serveur ?
     reponse: "Non. La lecture du texte, la reconnaissance et le classement se font
-      sur votre appareil. Dossiers n'a pas de serveur. Seule exception, si vous
-      la choisissez : la synchronisation iCloud, qui passe par votre compte
-      iCloud personnel, avec des fichiers chiffrés avant l'envoi."
+      sur votre appareil. Dossiers n'a pas de serveur. Vos documents ne quittent
+      l'appareil que si vous le décidez : avec la synchronisation iCloud, qui
+      passe par votre compte iCloud personnel avec des fichiers chiffrés avant
+      l'envoi ; quand vous envoyez ou exportez un document ; ou si vous placez
+      vos sauvegardes ou votre copie rangée dans un dossier en ligne."
+  - question: Dossiers utilise-t-il Apple Intelligence ?
+    reponse: Oui, quand elle est disponible et activée sur votre appareil. Elle aide
+      Dossiers à comprendre vos documents, directement sur l'appareil. Leur
+      contenu n'est envoyé à aucun serveur pour cette analyse. Sans Apple
+      Intelligence, Dossiers classe vos documents avec ses propres règles.
   - question: Comment ajouter un document ?
     reponse: >-
       Plusieurs possibilités :
@@ -120,11 +134,12 @@ faq:
   - question: Comment Dossiers nomme-t-il mes documents ?
     reponse: Par défaut, sous la forme « Type - Émetteur », par exemple « Avis
       d'imposition - DGFiP » ou « Facture - EDF ». Vous pouvez choisir un autre
-      format dans les Réglages, ou renommer un document à la main en touchant le
-      crayon à côté de son nom.
+      format dans les Réglages, ou renommer un document en touchant simplement
+      son nom dans sa fiche.
   - question: Un document est mal classé, que faire ?
-    reponse: "Ouvrez le document, puis le panneau d'informations : vous pouvez
-      changer la catégorie, le type, l'émetteur ou les dates. Dossiers retient
+    reponse: "Ouvrez le document, puis sa fiche d'informations, et touchez «
+      Corriger ces informations » : vous pouvez changer la nature du document,
+      la catégorie, l'émetteur, le montant ou les dates. Dossiers retient
       vos corrections et s'en sert pour les documents suivants du même
       émetteur."
   - question: Comment fonctionnent les rappels d'échéance ?
@@ -153,7 +168,23 @@ faq:
       Sauvegarde Dossiers du ... .dossiers » contenant vos documents et vos
       réglages, chiffré avec un mot de passe que vous choisissez. Rangez-le où
       vous voulez (iCloud Drive, disque externe...). Vous pouvez aussi activer
-      la sauvegarde automatique."
+      la sauvegarde automatique. Si un document n'a pas pu être inclus, Dossiers
+      vous le signale."
+  - question: Qu'est-ce que la copie rangée ?
+    reponse: >-
+      C'est une option, désactivée par défaut (Réglages › Copie rangée dans un
+      dossier). Dossiers enregistre une copie normale de vos documents, classée
+      en dossiers, à l'endroit de votre choix. Vous pouvez donc les ouvrir sans
+      l'app.
+
+
+      **Ces copies ne sont pas chiffrées** : toute personne qui a accès au
+      dossier ou au disque peut les lire. Un fichier que vous avez modifié
+      vous-même n'est jamais remplacé. Si vous désactivez l'option, les fichiers
+      déjà copiés restent en place.
+
+
+      La copie rangée ne remplace pas une sauvegarde.
   - question: Comment restaurer une sauvegarde ?
     reponse: >-
       Au premier lancement, l'assistant propose directement de restaurer une
@@ -190,12 +221,14 @@ faq:
       retrouvez si la synchronisation iCloud était activée (sur vos autres
       appareils, ou en réinstallant l'app), ou si vous avez une sauvegarde.
 confidentialite:
-  mise_a_jour: 29 octobre 2026
+  mise_a_jour: 28 décembre 2026
   politique:
     - titre: En une phrase
       texte: Dossiers ne collecte, ne transmet et ne partage aucune donnée avec Walys
-        ni avec qui que ce soit. Vos documents restent sur vos appareils et, si
-        vous l'activez, dans votre propre espace iCloud, chiffrés.
+        ni avec qui que ce soit. Vos documents restent chiffrés sur vos appareils
+        et, si vous l'activez, dans votre propre espace iCloud. Ils ne vont
+        ailleurs que si vous le décidez (envoi, export, sauvegarde ou copie
+        rangée).
     - titre: Éditeur de l'application
       texte: "Dossiers est développée et éditée par Wylfried Salcedo (Walys),
         entrepreneur individuel basé à La Réunion (France). Contact : [email]"
@@ -228,7 +261,9 @@ confidentialite:
         conservée dans le Trousseau de votre appareil ;
 
         - la lecture du texte (reconnaissance de caractères) et le classement
-        sont faits **sur l'appareil**, avec les outils intégrés d'Apple ;
+        sont faits **sur l'appareil**, avec les outils intégrés d'Apple, dont
+        Apple Intelligence quand elle est disponible. Le contenu de vos
+        documents n'est envoyé à aucun serveur pour cette analyse ;
 
         - Dossiers n'a aucun serveur, ne crée aucun compte et ne se connecte à
         aucune base de données de Walys.
@@ -270,6 +305,37 @@ confidentialite:
 
         Ce mot de passe n'est connu que de vous. S'il est perdu, la sauvegarde
         ne peut pas être ouverte, pas même par l'éditeur.
+    - titre: Copie rangée (facultative)
+      texte: >-
+        Si vous l'activez dans les Réglages, Dossiers enregistre une copie de vos
+        documents, classée en dossiers, à l'endroit que vous choisissez
+        (ordinateur, disque externe, iCloud Drive...). Cette option est
+        **désactivée par défaut**.
+
+
+        **Ces copies ne sont pas chiffrées par Dossiers**, pour rester lisibles
+        sans l'app. Leur protection dépend de l'endroit choisi : toute personne
+        qui y a accès peut les lire. Si vous choisissez un dossier synchronisé
+        en ligne, les copies sont aussi envoyées à ce service, selon ses propres
+        conditions.
+
+
+        Si vous désactivez l'option ou supprimez l'app, les fichiers déjà copiés
+        restent dans ce dossier : c'est à vous de les effacer si vous le
+        souhaitez.
+    - titre: Mode test (facultatif)
+      texte: >-
+        Un mode test, **désactivé par défaut**, peut noter ce que l'app a compris
+        et ce que vous avez corrigé, pour aider à l'améliorer. Ce journal reste
+        sur votre appareil. Walys ne le reçoit que si vous l'envoyez vous-même.
+
+
+        Le rapport simple est conçu pour ne contenir ni vos documents, ni leur
+        texte, ni vos données personnelles. Le **rapport détaillé**, à activer
+        séparément, contient de vraies informations tirées de vos documents
+        (noms, dates, extraits de texte) : vérifiez-le avant de l'envoyer. Si
+        vous m'envoyez un rapport, il sert uniquement à corriger l'app, et vous
+        pouvez me demander de le supprimer à tout moment.
     - titre: Suivi, publicité, traceurs
       texte: >-
         Dossiers :
@@ -317,8 +383,9 @@ confidentialite:
     - titre: Bibliothèques et services tiers
       texte: Dossiers n'intègre aucune bibliothèque logicielle tierce, aucun kit de
         développement (SDK) externe, ni aucun service tiers. Seuls les
-        frameworks d'Apple sont utilisés (SwiftUI, SwiftData, PDFKit, Vision,
-        VisionKit, CryptoKit, CloudKit), et ils fonctionnent sur votre appareil
+        frameworks d'Apple sont utilisés (par exemple SwiftUI, SwiftData, PDFKit,
+        Vision, VisionKit, Foundation Models, CryptoKit, CloudKit, EventKit et
+        WidgetKit), et ils fonctionnent sur votre appareil
         ou dans votre propre compte iCloud.
     - titre: Achats et avis
       texte: Les paiements sont gérés par Apple via l'App Store. Walys ne reçoit ni
@@ -338,7 +405,8 @@ confidentialite:
 
         - créer une sauvegarde complète (Réglages › Sauvegarde) ;
 
-        - supprimer un ou plusieurs documents ;
+        - supprimer un ou plusieurs documents (ils restent 30 jours dans la
+        corbeille de l'app, puis sont effacés) ;
 
         - supprimer l'application, ce qui efface ses données de l'appareil. Si
         la synchronisation iCloud était activée, les données restent dans votre
@@ -346,9 +414,10 @@ confidentialite:
         votre nom › iCloud › Gérer le stockage).
     - titre: Droits (RGPD)
       texte: >-
-        Walys ne collectant, ne stockant ni ne traitant aucune de vos données,
-        il n'existe aucune donnée détenue par l'éditeur sur laquelle exercer un
-        droit d'accès, de rectification ou de suppression. Vous gardez à tout
+        L'application ne transmet aucune de vos données à Walys. Sauf si vous
+        m'écrivez ou m'envoyez vous-même un rapport de test, je ne détiens donc
+        aucune donnée vous concernant. Dans ce cas, vous pouvez demander à la
+        consulter, à la corriger ou à la faire supprimer en m'écrivant. Vous gardez à tout
         moment un contrôle total sur vos informations, directement depuis l'app.
 
 
@@ -367,7 +436,7 @@ confidentialite:
         m'écrire à l'adresse suivante : [email]"
   stockage: Vos documents sont chiffrés et enregistrés **uniquement sur vos
     appareils**, et dans votre propre espace iCloud si vous activez la
-    synchronisation.
+    synchronisation. La copie rangée, facultative, n'est pas chiffrée.
   autorisations:
     - element: Appareil photo
       usage: Uniquement pour scanner vos documents
@@ -379,6 +448,8 @@ confidentialite:
       usage: Synchronisation chiffrée, si vous l'activez
     - element: Calendrier
       usage: Écriture seule, quand vous ajoutez une échéance
+    - element: Dossier choisi
+      usage: Copie rangée ou sauvegardes, si vous les activez
     - element: Widget
       usage: Dates et catégories des échéances ; noms masqués par défaut
 ---
