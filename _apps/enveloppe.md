@@ -10,37 +10,46 @@ teinte: vert
 accroche: Gérez votre argent liquide, billet par billet.
 slogan: Gérez votre argent liquide, billet par billet. Simple, rapide et
   totalement hors ligne.
-resume: "Un porte-monnaie et des enveloppes virtuelles pour suivre vos espèces
-  au quotidien : courses, épargne, budgets familiaux. Simple, rapide et
-  totalement hors ligne."
+resume: "Un porte-monnaie, des portefeuilles et des enveloppes virtuelles pour
+  suivre vos espèces au quotidien, dans 34 devises : courses, épargne, voyages,
+  budgets familiaux. Gratuite, simple et totalement hors ligne."
 plateformes: iPhone
-prix: Gratuit · formules Lite et Premium
+prix: Gratuit · dons facultatifs
 points:
-  - Gratuit, sans pub ni suivi
-  - Porte-monnaie et enveloppes
+  - Gratuit, sans pub, sans abonnement ni suivi
+  - Porte-monnaie, portefeuilles et enveloppes
+  - 34 devises, sans conversion
   - Détail des billets et pièces
   - Calcul de la monnaie rendue
   - Historique filtrable par mois
   - Widget écran d'accueil
   - Export CSV et sauvegarde
 description: "Enveloppe : gérez votre argent liquide avec un porte-monnaie et
-  des enveloppes virtuelles. Sans pub, sans suivi, 100 % hors ligne."
+  des enveloppes virtuelles, dans 34 devises. Gratuite, sans pub, sans suivi,
+  100 % hors ligne."
 presentation:
   titre: Le liquide, enfin sous contrôle.
-  texte: "Courses, épargne, argent de poche, budgets familiaux : Enveloppe vous
-    aide à savoir exactement combien vous avez, et où. Comme de vraies
-    enveloppes, en plus pratique."
+  texte: "Courses, épargne, argent de poche, voyages, budgets familiaux :
+    Enveloppe vous aide à savoir exactement combien vous avez, et où. Comme de
+    vraies enveloppes, en plus pratique. Et c'est gratuit."
 fonctions:
   - icone: portefeuille
-    titre: Porte-monnaie & enveloppes
-    texte: Répartissez vos espèces par usage et voyez d'un coup d'œil ce qu'il reste.
+    titre: Porte-monnaie, portefeuilles & enveloppes
+    texte: Répartissez vos espèces par usage, ajoutez d'autres portefeuilles et
+      voyez d'un coup d'œil ce qu'il reste.
   - icone: pieces
     titre: Billets et pièces
     texte: Saisissez le détail exact de vos billets et pièces, comme dans votre
       portefeuille.
   - icone: euro
     titre: Monnaie rendue
-    texte: Payez et laissez l'app calculer la monnaie qui revient dans l'enveloppe.
+    texte: Saisissez le montant à payer, l'app propose les billets et pièces à
+      donner, puis tient compte de la monnaie rendue.
+  - icone: euro
+    titre: 34 devises
+    texte: Euro, dollar, livre, franc CFA, franc Pacifique, roupie, ariary… Une
+      devise principale, et une devise propre à chaque enveloppe si besoin.
+      Aucune conversion.
   - icone: graphique
     titre: Historique par mois
     texte: Retrouvez chaque mouvement et filtrez par mois pour suivre vos dépenses.
@@ -62,9 +71,9 @@ infos:
   - libelle: Plateforme
     valeur: iPhone
   - libelle: Prix
-    valeur: Gratuit · Lite et Premium en option
-  - libelle: Essai
-    valeur: 1 mois offert sur les abonnements
+    valeur: Gratuit · dons facultatifs
+  - libelle: Devises
+    valeur: 34 devises
   - libelle: Langues
     valeur: 7 langues
   - libelle: Connexion
@@ -73,7 +82,7 @@ vie_privee:
   titre: Votre argent ne regarde que vous.
   texte: "Enveloppe fonctionne sans internet, sans compte et sans aucune
     autorisation particulière. Vos montants restent sur votre iPhone. Les
-    formules sont payées via votre compte Apple : je ne reçois aucune
+    dons éventuels passent par votre compte Apple : je ne reçois aucune
     information sur vous."
 support:
   appareil: ex. iPhone 15
@@ -81,39 +90,34 @@ support:
 faq:
   - question: Enveloppe est-elle gratuite ?
     reponse: >-
-      Oui. **Enveloppe Basic** est gratuite : porte-monnaie, paiement
-      automatique, historique et style Simplifié.
+      Oui, entièrement. Toutes les fonctions sont offertes à tout le monde :
+      enveloppes et portefeuilles illimités, tous les styles, le widget et la
+      sauvegarde. Pas de pub, pas d'abonnement.
 
 
-      Pour aller plus loin, deux formules au choix :
-
-
-      - **Enveloppe Lite** : 1 enveloppe, les styles Liquid effect et Réaliste,
-      le widget et la sauvegarde ;
-
-      - **Enveloppe Premium** : la même chose, avec des enveloppes illimitées.
-
-
-      Lite et Premium existent au mois ou à l'année, avec **1 mois d'essai
-      gratuit** pour les nouveaux abonnés. Premium existe aussi **à vie**, en un
-      seul achat. Les prix sont affichés dans l'app, dans votre monnaie.
+      Si l'app vous rend service, vous pouvez la soutenir par un **don
+      unique** (un café, un petit-déjeuner ou un repas), dans Réglages ›
+      Soutenir Enveloppe. Un don est facultatif et ne débloque rien de plus.
+  - question: "J'ai encore un abonnement en cours : que faire ?"
+    reponse: "Il n'est plus nécessaire : vous gardez toutes les fonctions sans
+      payer. Pour l'arrêter, touchez « Résilier mon ancien abonnement » dans
+      les Réglages de l'app, ou allez dans Réglages de l'iPhone › votre nom ›
+      Abonnements › Enveloppe."
   - question: "J'avais acheté l'app avant : dois-je payer à nouveau ?"
-    reponse: "Non. Si vous avez acheté Enveloppe quand elle était payante (ou reçu
-      un code de téléchargement), vous gardez l'accès complet pour toujours,
-      sans rien payer. Il s'affiche dans Réglages › Ma formule. Si besoin,
-      touchez « Restaurer les achats »."
-  - question: Comment résilier mon abonnement ?
-    reponse: "L'abonnement est géré par Apple. Sur l'iPhone : Réglages › votre nom ›
-      Abonnements › Enveloppe, ou dans l'app : Réglages › Ma formule › Gérer mon
-      abonnement. Résiliez au moins 24 h avant la fin de la période pour éviter
-      le renouvellement : vous gardez l'accès jusqu'à la fin de la période
-      payée."
-  - question: Que deviennent mes enveloppes si j'arrête mon abonnement ?
-    reponse: Rien n'est supprimé. Vos enveloppes restent dans l'app, simplement
-      verrouillées (avec un cadenas) jusqu'à ce que vous repreniez une formule.
-      Le porte-monnaie et l'historique restent utilisables gratuitement.
-  - question: Comment obtenir un remboursement ?
-    reponse: Les paiements passant par Apple, les demandes de remboursement se font
+    reponse: Non. Enveloppe est désormais gratuite pour tout le monde, vous n'avez
+      rien à faire.
+  - question: Puis-je utiliser une autre devise que l'euro ?
+    reponse: >-
+      Oui, 34 devises sont disponibles : euro, dollar, livre sterling, franc
+      suisse, yen, franc CFA, franc Pacifique, roupie, ariary, dirham…
+
+
+      Choisissez votre devise principale dans Réglages › Devise principale :
+      c'est celle du porte-monnaie. Chaque enveloppe ou portefeuille peut aussi
+      avoir sa propre devise, par exemple pour un voyage. Aucun montant n'est
+      jamais converti.
+  - question: Comment être remboursé d'un don ?
+    reponse: Les dons passant par Apple, les demandes de remboursement se font
       directement auprès d'Apple sur reportaproblem.apple.com.
   - question: Comment sauvegarder mes données ?
     reponse: "Dans les Réglages de l'app, choisissez la sauvegarde : un fichier est
@@ -134,9 +138,7 @@ faq:
       1. Sur l'ancien iPhone, faites une sauvegarde et enregistrez-la dans
       iCloud Drive.
 
-      2. Sur le nouvel iPhone, retéléchargez Enveloppe depuis l'App Store, avec
-      le même identifiant Apple. Votre formule est reconnue automatiquement
-      (sinon : Réglages › Ma formule › Restaurer les achats).
+      2. Sur le nouvel iPhone, téléchargez Enveloppe depuis l'App Store.
 
       3. Restaurez la sauvegarde depuis les Réglages de l'app.
   - question: Comment exporter mes mouvements ?
@@ -147,14 +149,14 @@ faq:
       Ajouter un widget », et cherchez Enveloppe.
   - question: L'app a-t-elle besoin d'internet ?
     reponse: Non. Enveloppe fonctionne entièrement hors ligne et n'envoie aucune
-      donnée. Internet sert seulement à souscrire ou restaurer une formule (via
-      l'App Store) et à afficher la version en ligne de l'aide.
+      donnée. Internet sert seulement à faire un don (via l'App Store) et à
+      afficher la version en ligne de l'aide.
   - question: "J'ai supprimé l'app : mes données sont-elles perdues ?"
     reponse: "Les données sont stockées dans l'app : la supprimer les efface. Seule
       une sauvegarde que vous avez enregistrée dans Fichiers permet de les
       retrouver."
 confidentialite:
-  mise_a_jour: 13 novembre 2026
+  mise_a_jour: 31 décembre 2026
   politique:
     - titre: En une phrase
       texte: Enveloppe ne collecte, ne transmet et ne partage aucune donnée. Tout ce
@@ -164,8 +166,8 @@ confidentialite:
         L'application vous permet d'enregistrer :
 
 
-        - le contenu de votre porte-monnaie et de vos enveloppes (billets et
-        pièces)
+        - le contenu de votre porte-monnaie, de vos portefeuilles et de vos
+        enveloppes (billets et pièces, et leur devise)
 
         - des libellés et montants d'opérations
 
@@ -192,7 +194,7 @@ confidentialite:
         - ne se connecte à aucune base de données en ligne
 
         - ne nécessite aucune connexion Internet pour fonctionner (Internet
-        sert seulement aux achats via l'App Store et à l'affichage de l'aide en
+        sert seulement aux dons via l'App Store et à l'affichage de l'aide en
         ligne)
 
         - ne crée aucun compte utilisateur
@@ -216,19 +218,18 @@ confidentialite:
         - n'intègre aucun outil d'analyse ou de mesure d'audience (analytics)
         - n'intègre aucun SDK tiers de suivi publicitaire
         - ne vend, ne loue et ne partage aucune information avec qui que ce soit
-    - titre: Achats et abonnements
+    - titre: Dons et achats intégrés
       texte: >-
-        Enveloppe est gratuite et propose des formules payantes (Enveloppe Lite
-        et Enveloppe Premium, en abonnement ou à vie). Ces achats sont
-        entièrement gérés par **Apple**, qui est le vendeur : paiement,
-        facturation, renouvellement, résiliation et remboursements.
+        Enveloppe est entièrement gratuite. Elle propose des dons facultatifs
+        (achats intégrés uniques), qui ne débloquent aucune fonction. Ces dons
+        sont entièrement gérés par **Apple**, qui est le vendeur : paiement,
+        facturation et remboursements.
 
 
         Je ne reçois ni votre nom, ni votre e-mail, ni vos coordonnées
-        bancaires. Pour savoir si une formule est active, l'app interroge
-        l'App Store directement depuis votre iPhone, à l'aide du framework
-        StoreKit d'Apple ; aucune information n'est envoyée à Walys ni à un
-        autre serveur.
+        bancaires. Les dons passent par le framework StoreKit d'Apple,
+        directement depuis votre iPhone ; aucune information n'est envoyée à
+        Walys ni à un autre serveur.
     - titre: Autorisations demandées par l'application
       texte: "Enveloppe ne demande accès à aucune fonctionnalité sensible de votre
         iPhone : ni appareil photo, ni microphone, ni contacts, ni localisation,
@@ -239,8 +240,8 @@ confidentialite:
         développement (SDK) externe, ni aucun service tiers d'aucune sorte.
         Seuls les frameworks natifs d'Apple sont utilisés : SwiftUI et
         SwiftData, qui ne transmettent aucune donnée hors de votre appareil, et
-        StoreKit, qui sert uniquement à vérifier et à effectuer les achats
-        auprès de l'App Store."
+        StoreKit, qui sert uniquement à effectuer les dons auprès de l'App
+        Store."
     - titre: Export et suppression de vos données
       texte: >-
         Vous pouvez à tout moment :
@@ -281,7 +282,7 @@ confidentialite:
     décidez (app Fichiers, iCloud Drive…).
   autorisations:
     - element: Internet
-      usage: Uniquement pour les achats via l'App Store et l'aide en ligne
+      usage: Uniquement pour les dons via l'App Store et l'aide en ligne
     - element: Localisation, contacts, photos, micro
       usage: Non demandés
     - element: Widget
