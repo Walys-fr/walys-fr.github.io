@@ -1,6 +1,6 @@
 ---
 nom: Dossiers
-ordre: 4
+ordre: 3
 published: true
 statut: dispo
 avec_compte: false
