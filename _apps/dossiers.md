@@ -2,7 +2,7 @@
 nom: Dossiers
 ordre: 4
 published: true
-statut: bientot
+statut: dispo
 avec_compte: false
 lien_app_store: https://apps.apple.com/fr/app/dossiers-by-walys/id6826585801
 icone: /assets/images/apps/AppIcon-iOS-Default-1024@1x-1.png
